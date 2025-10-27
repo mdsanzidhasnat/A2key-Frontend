@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌗 Global background & text fix */
+@layer base {
+  html, body, #root {
+    @apply min-h-screen w-full transition-colors duration-300;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+  }
+}
